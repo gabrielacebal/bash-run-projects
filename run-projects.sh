@@ -5,19 +5,17 @@
 
 # Add the projects directory path.
 # Always use forward slashes (/):
-path="/c/Claro/"
+path="/c/Projects/"
 
 # Add the projects you want to run.
 # Only specify the project name:
 projects=(
-  #"${path}cob-host-mf"
-  #"${path}cob-navbar-mf"
-  "${path}cob-common-mf"
-  "${path}cob-store-mf"
-  #"${path}cob-spe-payments-mf"
-  "${path}cob-search-ticket-mf"
-  #"${path}cob-anul-ticket-mf"
-  #"${path}cob-tabs-recaudations-mf"
+  #"${path}ref-host-mf"
+  #"${path}ref-navbar-mf"
+  "${path}ref-common-mf"
+  "${path}ref-store-mf"
+  "${path}ref-search-code-mf"
+  #"${path}ref-tabs-code-mf"
 )
 
 # true = run npm install before npm start
