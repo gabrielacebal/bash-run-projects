@@ -36,7 +36,7 @@ multi-project-runner/
 Open `run-projects.sh` and update the base path where your projects are located:
 
 ```bash
-path="/c/Claro/"
+path="/c/Projects/"
 ```
 
 Use forward slashes (`/`), even when running the script on Windows through Git Bash.
@@ -45,9 +45,9 @@ Then configure the projects you want to start:
 
 ```bash
 projects=(
-  "${path}cob-common-mf"
-  "${path}cob-store-mf"
-  "${path}cob-search-ticket-mf"
+  "${path}ref-common-mf"
+  "${path}ref-store-mf"
+  "${path}ref-search-code-mf"
 )
 ```
 
@@ -55,8 +55,8 @@ To disable a project temporarily, comment out its line:
 
 ```bash
 projects=(
-  #"${path}cob-host-mf"
-  "${path}cob-common-mf"
+  #"${path}ref-host-mf"
+  "${path}ref-common-mf"
 )
 ```
 
@@ -118,10 +118,10 @@ At the end, the `wait` command keeps the script active until all background proc
 ## Example Output
 
 ```text
-📁 Project: /c/Claro/cob-common-mf
+📁 Project: /c/Project/ref-common-mf
 ▶️ Running npm start...
 
-📁 Project: /c/Claro/cob-store-mf
+📁 Project: /c/Project/ref-store-mf
 ▶️ Running npm start...
 
 🔥 All npm start commands have been launched.
@@ -130,7 +130,7 @@ At the end, the `wait` command keeps the script active until all background proc
 If a configured directory does not exist, the script displays a warning and continues:
 
 ```text
-⚠️ Path does not exist: /c/Claro/example-project
+⚠️ Path does not exist: /c/Project/example-project
 ```
 
 ## Stopping the Projects
